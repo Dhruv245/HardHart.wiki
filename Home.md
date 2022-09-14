@@ -1,3 +1,15 @@
+## *Creating a project*
+
+
+**Sample project**
+
+
+To create a sample project, run npx hardhat in your project folder. You should see the following prompt:
+
+
+![hardhart](https://user-images.githubusercontent.com/52127829/190066944-12ff9762-7267-4bcc-b48c-800dbbb6638d.jpeg)
+
+
 ## *Setting up hardhat*
 
 Go to the terminal then write down the following code :-
@@ -71,6 +83,12 @@ Now we are going to create xdc wallet account
 
 4) Now get tokens in your account by using xdc faucet 
 ![image](https://user-images.githubusercontent.com/52127829/189984854-0e524c21-5f64-4e8b-96d1-4f0b7d048942.png)
+
+
+
+## *Deploying*
+
+`npx hardhat run scripts/deploy.js`
 
 
 ## *Smart Contracts photos*
