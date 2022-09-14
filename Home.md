@@ -1,3 +1,27 @@
+## *Using Hardhat*
+
+
+## *Overview*
+
+
+Hardhat is an Ethereum development environment that provides an easy way to deploy contracts, run tests and debug Solidity code locally.
+
+## *What you will learn*
+
+
+In this tutorial, you will learn how to set up Hardhat and use it to build, test and deploy a simple smart contract.
+
+## *What you will do*
+
+
+* Set up Hardhat
+* Create a simple smart contract
+* Compile contract
+* Test contract
+
+
+
+
 ## *Creating a project*
 
 
