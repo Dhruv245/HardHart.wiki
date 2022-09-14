@@ -90,6 +90,9 @@ Now we are going to create xdc wallet account
 
 `npx hardhat run scripts/deploy.js`
 
+The contact will be deployed on XDC mainnet
+
+
 
 ## *Smart Contracts photos*
 
